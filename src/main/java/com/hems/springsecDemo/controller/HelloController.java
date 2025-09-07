@@ -1,4 +1,4 @@
-package com.hems.springsecDemo.controller;
+package com.hems.springsecDemo.controller   ;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
